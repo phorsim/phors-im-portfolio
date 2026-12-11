@@ -2,15 +2,15 @@
 <!-- Replace your-domain.example with the deployed site's domain before publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-domain.example/</loc>
+    <loc>https://phorsimportfolio.vercel.app/</loc>
   </url>
   <url>
-    <loc>https://your-domain.example/about.html</loc>
+    <loc>https://phorsimportfolio.vercel.app/about.html</loc>
   </url>
   <url>
-    <loc>https://your-domain.example/projects.html</loc>
+    <loc>https://phorsimportfolio.vercel.app/projects.html</loc>
   </url>
   <url>
-    <loc>https://your-domain.example/contact.html</loc>
+    <loc>https://phorsimportfolio.vercel.app/contact.html</loc>
   </url>
 </urlset>
