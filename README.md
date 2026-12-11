@@ -22,9 +22,10 @@ No build step or package installation is required.
 
 ## Before publishing
 1. Keep the GitHub, LinkedIn, Telegram, and Gmail links in `contact.html` and `js/main.js` up to date.
-2. Add GitHub repository and live-demo links to each project card in `projects.html`.
-3. Check project details and update them to match the final features you personally completed.
-4. Verify your profile photo and PNC logo in the `assets/` folder.
+2. Replace `your-domain.example` in `sitemap.xml` with the deployed site's domain before submitting the sitemap to search engines.
+3. Add GitHub repository and live-demo links to each project card in `projects.html`.
+4. Check project details and update them to match the final features you personally completed.
+5. Verify your profile photo and PNC logo in the `assets/` folder.
 
 ## Deploy
 You can publish this static site using GitHub Pages, Netlify, or Vercel:
